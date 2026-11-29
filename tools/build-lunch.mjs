@@ -51,7 +51,11 @@ async function skriv(data) {
 async function main() {
   const idag = stockholmIdag();
   const schemalagt = /lunch-dagligen/.test(process.env.INCOMING_HOOK_BODY || "");
-  const tvinga = process.env.LUNCH_HAMTA === "ja";
+  // Engångsreglage: filen tools/hamta-idag.txt med dagens datum (ÅÅÅÅ-MM-DD) tillåter ett anrop just den dagen,
+  // t.ex. för att prova efter en ändring hos kvartersmenyn. Spärren "högst ett anrop per dag" gäller ändå.
+  let reglage = "";
+  try { reglage = (await fs.readFile(path.join(ROOT, "tools/hamta-idag.txt"), "utf8")).trim(); } catch {}
+  const tvinga = process.env.LUNCH_HAMTA === "ja" || reglage === idag;
 
   // Den publicerade filen (samma domän, inte kvartersmenyn)
   let tidigare = null;
