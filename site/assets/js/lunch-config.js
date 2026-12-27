@@ -4,8 +4,8 @@ window.CANTINO_LUNCH_CONFIG = {
   // Publicerat Google-kalkylark (svaren från lunchformuläret) som CSV.
   csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vR_6Nn57kCMdA-so8nGnJ89J8zJAmGFCm5VNJxQ6pqdJHuviOPtZXb0CzmUNyyArjoLeWPBTXW5-yA-/pub?gid=190938577&single=true&output=csv",
 
-  // Visas i reservläget. Byt till adressen till Cantinos egen sida på kvartersmenyn.se.
-  kvartersmenynUrl: "https://www.kvartersmenyn.se/",
+  // Visas i reservläget: Cantinos egen sida på kvartersmenyn.se.
+  kvartersmenynUrl: "https://cantino.kvartersmenyn.se/",
 
   tider: { dagar: "Måndag–fredag", fran: "11:00", till: "15:00" },
 

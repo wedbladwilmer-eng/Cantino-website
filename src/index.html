@@ -135,7 +135,7 @@
     <div class="section-head">
       <p class="label">À la carte från kl. 15</p>
       <h2 id="menu-title">Kvällsmenyn</h2>
-      <p class="intro">Grillrätter, nybakad pizza och ett glas vin eller champagne till. Fråga gärna personalen om allergener.</p>
+      <p class="intro">Grillrätter, burgare, nybakad pizza och ett glas vin till. Fråga gärna personalen om allergener.</p>
     </div>
     <div class="menu-cols" id="menu-preview"></div>
     <p class="demo" id="menu-demo" hidden></p>
@@ -231,7 +231,7 @@
   /* ---- Kvällsmenyn: ett urval på startsidan ---- */
   getJSON("meny").then(function (M) {
     var box = $("#menu-preview");
-    ["forratter", "varmratter", "pizza"].forEach(function (id) {
+    ["grill", "burgare", "pizza"].forEach(function (id) {
       var cat = M.kategorier.filter(function (c) { return c.id === id; })[0];
       if (cat) box.appendChild(renderCategory(cat, 4));
     });
