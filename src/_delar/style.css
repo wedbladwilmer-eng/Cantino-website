@@ -234,8 +234,11 @@ h1, h2, h3 { margin: 0; font-family: var(--f-display); font-weight: 600; text-tr
 .page-top { padding-top: clamp(150px, 16vw, 200px); padding-bottom: clamp(64px, 8vw, 104px); }
 .page-top .back { margin-top: 26px; }
 .menu-full { padding-bottom: clamp(80px, 10vw, 140px); }
-.menu-full .menu-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 0; row-gap: 72px; column-gap: clamp(48px, 7vw, 120px); }
-@media (max-width: 899px) { .menu-full .menu-cols { grid-template-columns: 1fr; } }
+.menu-full .menu-cols { display: block; columns: 2; margin-top: 0; column-gap: clamp(48px, 7vw, 120px); }
+.menu-full .menu-cat { padding-bottom: 72px; }
+.menu-full .dish { break-inside: avoid; }
+.menu-full .menu-cat h3, .menu-full .menu-cat .notis, .menu-full .menu-cat .sub { break-after: avoid; }
+@media (max-width: 899px) { .menu-full .menu-cols { columns: 1; } .menu-full .menu-cat { padding-bottom: 48px; } }
 
 /* Formulär (sällskap) */
 .inquiry { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(40px, 6vw, 96px); padding-bottom: clamp(80px, 10vw, 140px); }

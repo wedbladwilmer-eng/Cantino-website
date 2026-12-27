@@ -23,8 +23,8 @@ Rättens namn visas i fetstil när raden innehåller "serveras med", "toppas med
 
 **Fast information** (öppettider, ordinarie pris, avhämtnings- och pensionärspris, vad som ingår,
 länken till kalkylarket och till kvartersmenyn.se) står i `assets/js/lunch-config.js`.
-Ändra där och publicera `site/` som vanligt. **Byt `kvartersmenynUrl` till adressen till Cantinos egen
-sida på kvartersmenyn.se**: just nu går länken till kvartersmenyn.se:s startsida.
+Ändra där och publicera `site/` som vanligt. `kvartersmenynUrl` går till Cantinos egen
+sida, cantino.kvartersmenyn.se.
 
 Koden finns i `assets/js/lunch.js`. Testerna körs med:
 ```
@@ -40,7 +40,7 @@ node tools/test_lunch_e2e.js           # i webbläsaren: alla fall plus skärmdu
 - `"vegetarisk": true` skriver VEG efter namnet, `"husets": true` skriver HUSETS.
 - `{ "rubrik": "Vin" }` skapar en underrubrik (används under Dryck).
 - `"notis"` på en kategori visas som en kort kursiv rad under kategorinamnet.
-- Startsidan visar de fyra första rätterna i Förrätter, Varmrätter & grill och Pizza.
+- Startsidan visar de fyra första rätterna i Från grillen, Husets burgare och Pizza.
   Hela menyn visas på sidan `/meny`.
 - Sätt `"demo": false` när menyn är riktig, så försvinner raden "Exempelmeny".
 
